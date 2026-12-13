@@ -1,17 +1,15 @@
-# Enterprise Next.js 15 AI Dashboard & Multi-Agent Orchestrator
+# NexusCore-OS — Multi-Agent Orchestration Operating System
 
-An advanced, production-grade enterprise dashboard integrated with an autonomous **Multi-Tier AI Agent Orchestrator** and dynamic state machine tracking. Built using cutting-edge protocols for high-throughput automated system analytics.
+A production-ready multi-agent orchestration system built with **TypeScript, AWS Bedrock Nova-Pro, LangGraph, and AWS Strands Agents SDK** for autonomous task execution and enterprise workflow routing.
 
 ## 🚀 Key Architectural Features
-- **Model Context Protocol (MCP) Client Execution:** Secure, context-aware integration channel for decoupled autonomous sub-agents.
-- **Deterministic Token Routing:** Configured with low-temperature `gpt-4o` engines ensuring hyper-stable automated enterprise pipeline decisions.
-- **Robust Failure Domain Isolation:** Integrated active state tracking logic preventing execution bottlenecks and cascading failures.
-- **Microservices-Ready Data Models:** Pre-configured telemetry parameters designed for seamless integration with high-concurrency caching frameworks.
+- **Multi-Agent Orchestration Kernel:** Coordinates specialized sub-agents (`advanced-agent.ts`, `mcp-agent.ts`) using directed state graphs (`LangGraph`).
+- **AWS Bedrock & Strands Integration:** Configured with **AWS Bedrock Nova-Pro** and **AWS Strands Agents SDK** for low-latency, deterministic reasoning pipelines.
+- **Model Context Protocol (MCP) Support:** Standardized context-sharing layer allowing decoupled agents to invoke external tools safely.
+- **Active State & Failure Recovery:** Tracks execution state across asynchronous steps to prevent bottlenecks and cascading failures.
 
 ## 🛠️ Production Tech Stack
-- **Framework:** Next.js 15 (App Router Architecture)
 - **Language:** TypeScript / Node.js
-- **Intelligence Layer:** OpenAI Developer SDK / Custom Multi-Agent Kernel
-- **Persistence Tier:** Supabase & Encrypted PostgreSQL Instances
-- **Infrastructure:** Pre-configured Docker Contexts & Automated Testing Ready
--
+- **Orchestration Framework:** LangGraph & AWS Strands Agents SDK
+- **Foundation Models:** AWS Bedrock (Nova-Pro)
+- **Protocol Layer:** Model Context Protocol (MCP)
